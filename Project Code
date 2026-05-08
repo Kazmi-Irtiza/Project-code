@@ -1,0 +1,1266 @@
+#include <iostream>
+#include <conio.h>
+#include <windows.h>
+#include <clocale>
+#include <fcntl.h>
+#include <io.h>
+#include <locale>
+#include <sapi.h>
+
+#pragma comment(lib, "sapi.lib")
+
+using namespace std;
+
+void speak(const wchar_t* text)
+{
+    ISpVoice* pVoice = NULL;
+
+    if (FAILED(CoInitialize(NULL)))
+        return;
+
+    HRESULT hr = CoCreateInstance(
+        CLSID_SpVoice,
+        NULL,
+        CLSCTX_ALL,
+        IID_ISpVoice,
+        (void**)&pVoice
+    );
+
+    if (SUCCEEDED(hr))
+    {
+        pVoice->Speak(text, 0, NULL);
+        pVoice->Release();
+    }
+
+    CoUninitialize();
+}
+
+
+
+class Old {
+public:
+    char choice;
+public:
+    // PROFICIENCY 1 LEVEL 1
+    void prof1lvl1() {           // LEVEL 1 TITLE
+        system("cls");
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "                                                         LEVEL 1 : Thorn                 " << endl << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        speak(L"Level 1. Today we will learn about the Old English letter 'thorn'. Press any key to continue.");
+        _getch();
+
+        system("cls");           // QUESTION 1
+        char choice;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q1. Identify the sound made by the given letter: ";
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "                                                                 Þ/þ (Thorn)" << endl;
+        cout << endl << endl;
+        cout << "                                                    1. T                           2. Th" << endl;
+        cout << "                                                    3. Ma                          4. Sla" << endl;
+        cout << endl << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        speak(L"Question 1. Identify the sound made by the given letter: Th/th, Also known as thorn.");
+        choice = _getch();
+        if (choice == '2') {
+            cout << endl << "CORRECT ANSWER! The character 'þ', also known as 'Thorn', is an old English letter used to represent the 'th' sound." << endl;
+            cout << "It has unfortunately fallen out of public use in Modern English and is now considered old fashioned and archaic.";
+            speak(L"CORRECT ANSWER! The character known as 'Thorn' is an old English letter used to represent the 'th' sound.");
+            speak(L"It has unfortunately fallen out of public use in Modern English and is now considered old fashioned and archaic.");
+        }
+        else {
+            cout << "WRONG ANSWER! The character 'þ', also known as 'Thorn', is an old English letter used to represent the 'th' sound." << endl;
+            cout << "It has unfortunately fallen out of public use in Modern English and is now considered old fashioned and archaic.";
+            speak(L"WRONG ANSWER! The character known as 'Thorn' is an old English letter used to represent the 'th' sound.");
+            speak(L"It has unfortunately fallen out of public use in Modern English and is now considered old fashioned and archaic.");
+        }
+        _getch();
+
+        system("cls");         // QUESTION 2
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q2. Identify the correct use of the letter 'þ'";
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << endl;
+        cout << "                          1. Who do you think you are pal?" << endl;
+        cout << "                          2. Who do you think you are þal?" << endl;
+        cout << "                          3. Who do you þink you are pal?" << endl;
+        cout << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        speak(L"Question 2. Identify the correct use of the letter thorn.");
+        choice = _getch();
+        if (choice == '3') {
+            cout << endl << "CORRECT ANSWER!";
+            speak(L"CORRECT ANSWER!");
+        }
+        else {
+            cout << "WRONG ANSWER! The third sentence is correct, because 'þ' represents the 'Th' sound.";
+            speak(L"WRONG ANSWER! The third sentence is correct, because thorn represents the 'Th' sound.");
+        }
+        _getch();
+
+        system("cls");         // QUESTION 3
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q3. Identify the correct use of the letter 'þ'";
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << endl;
+        cout << "                          1. þou shall not take þine's birthright" << endl;
+        cout << "                          2. How do þhey noþ see þhe truth?" << endl;
+        cout << "                          3. Where do you feel þain?" << endl;
+        cout << "                          4. þeople in þain þrefer to be sleeping?" << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        speak(L"Question 3. Identify the correct use of the letter thorn.");
+        choice = _getch();
+        if (choice == '1') {
+            cout << endl << "CORRECT ANSWER!";
+            speak(L"CORRECT ANSWER!");
+        }
+        else {
+            cout << "WRONG ANSWER! The first sentence is correct, because 'þ' represents the 'Th' sound.";
+            speak(L"WRONG ANSWER! The first sentence is correct, because thorn represents the 'Th' sound.");
+        }
+        _getch();
+
+        system("cls");         // QUESTION 4
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q4. Identify the correct use of the letter 'þ'";
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << endl;
+        cout << "                          1. Who do you think you are pal?" << endl;
+        cout << "                          2. Who do you think you are þal?" << endl;
+        cout << "                          3. Who do you þink you are pal?" << endl;
+        cout << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        speak(L"Question 3. Identify the correct use of the letter thorn.");
+        choice = _getch();
+        if (choice == '1') {
+            cout << endl << "CORRECT ANSWER!";
+            speak(L"CORRECT ANSWER!");
+        }
+        else {
+            cout << "WRONG ANSWER! The third sentence is correct, because 'þ' represents the 'Th' sound.";
+            speak(L"WRONG ANSWER! The third sentence is correct, because thorn represents the 'Th' sound.");
+        }
+        _getch();
+    }
+
+    void prof1lvl2() {   // LEVEL 2 TITLE
+        system("cls");
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "                                                         LEVEL 2 : Wynn                 " << endl << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        speak(L"Level 2. Today we will learn about the Old English letter 'Wynn'. Press any key to continue.");
+        _getch();
+
+        system("cls");           // QUESTION 1
+        char choice;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q1. Identify the sound made by the given letter: ";
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "                                                                 Ƿ/ƿ (Wynn): " << endl;
+        cout << endl << endl;
+        cout << "                                                    1. W                           2. in" << endl;
+        cout << "                                                    3. e                          4. Ee" << endl;
+        cout << endl << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        speak(L"Question 1. Identify the sound made by the given letter:");
+        choice = _getch();
+        if (choice == '1') {
+            cout << endl << "CORRECT ANSWER! The character 'ƿ', also known as 'Wynn', is an old English letter used to represent the 'w' sound." << endl;
+            cout << "It has unfortunately fallen out of public use in Modern English and is now considered old fashioned and archaic.";
+            speak(L"CORRECT ANSWER! The character known as 'Wynn' is an old English letter used to represent the 'w' sound."); 
+            speak(L"It has unfortunately fallen out of public use in Modern English and is now considered old fashioned and archaic.");
+        }
+        else {
+            cout << "WRONG ANSWER! The character 'ƿ', also known as 'Wynn', is an old English letter used to represent the 'w' sound." << endl;
+            cout << "It has unfortunately fallen out of public use in Modern English and is now considered old fashioned and archaic.";
+            speak(L"WRONG ANSWER! The character known as 'Wynn' is an old English letter used to represent the 'w' sound.");
+            speak(L"It has unfortunately fallen out of public use in Modern English and is now considered old fashioned and archaic.");
+        }
+        _getch();
+
+        system("cls");         // QUESTION 2
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q2. Identify the correct use of the letter 'ƿ'";
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << endl;
+        cout << "                          1. Ƿ lofe to eat food" << endl;
+        cout << "                          2. Ƿe love to eat food." << endl;
+        cout << "                          3. Ƿe lofe to eat food.." << endl;
+        cout << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        speak(L"Question 2. Identify the correct us of the letter 'wynn':");
+        choice = _getch();
+        if (choice == '2' || choice == '3') {
+            cout << endl << "CORRECT ANSWER! Both the second and third answers are correct." << endl;
+            cout << "The reason 3rd sentence is correct, is because 'f' used to represent the 'v' sound.";
+        }
+        else {
+            cout << "WRONG ANSWER! Both the second and third answers are correct." << endl;
+            cout << "The reason 3rd sentence is correct, is because 'f' used to represent the 'v' sound.";
+        }
+        _getch();
+
+        system("cls");         // QUESTION 3
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q3. Identify the correct use of the letter 'ƿ'";
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << endl;
+        cout << "                          1. Ƿe do not need þy aid " << endl;
+        cout << "                          2. Ƿen is the war starting?" << endl;
+        cout << "                          3. Ƿe ƿill help you ƿin this ƿar. " << endl;
+        cout << "                          4. Isn't þis more preferrable to sleeǷing?" << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        choice = _getch();
+        if (choice == '1' || choice == '3') {
+            cout << endl << "CORRECT ANSWER! Both 1st and 3rd sentences were correct, because of the use of thorn and wynn.";
+        }
+        else {
+            cout << "WRONG ANSWER! The 1st and 3rd sentences were correct, because of the use of thorn and wynn.";
+        }
+        _getch();
+    }
+
+    void prof1lvl3() {   // LEVEL 3 TITLE
+        system("cls");
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "                                                         LEVEL 3 : Ash                 " << endl << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        speak(L"Level 3. Today we will learn about the Old English letter 'Ash'. Press any key to continue.");
+        _getch();
+
+        system("cls");           // QUESTION 1
+        char choice;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q1. Identify the sound made by the given letter: ";
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "                                                                 Æ/æ (Ash): " << endl;
+        cout << endl << endl;
+        cout << "                                                    1. ae                           2. sh" << endl;
+        cout << "                                                    3. xz                          4. a" << endl;
+        cout << endl << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        choice = _getch();
+        if (choice == '4') {
+            cout << endl << "CORRECT ANSWER! The character 'æ', also known as 'Ash', is an old English letter used to represent the 'a' sound." << endl;
+            cout << "It has unfortunately fallen out of public use in Modern English and is now considered old fashioned and archaic.";
+        }
+        else {
+            cout << "WRONG ANSWER! The character 'æ', also known as 'Ash', is an old English letter used to represent the 'a' sound." << endl;
+            cout << "It has unfortunately fallen out of public use in Modern English and is now considered old fashioned and archaic.";
+        }
+        _getch();
+        
+        system("cls");     // QUESTION 2
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q1. Identify the sound made by the letter 'æ' (Ash): ";
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "                                                                 Æ/æ (Ash)" << endl;
+        cout << endl << endl;
+        cout << "                                                    1. ay (as in 'day')" << endl;
+        cout << "                                                    2. a (as in 'cat')" << endl;
+        cout << "                                                    3. ee (as in 'see')" << endl;
+        cout << "                                                    4. a (as in 'father')" << endl;
+        cout << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        choice = _getch();
+        if (choice == '2') {
+            cout << endl << "CORRECT ANSWER! 'æ' (Ash) represents the short 'a' sound like in 'cat'." << endl;
+        }
+        else {
+            cout << endl << "WRONG ANSWER! 'æ' (Ash) represents the short 'a' sound like in 'cat'." << endl;
+        }
+        _getch();
+
+        system("cls");         // QUESTION 3
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q2. Identify the correct use of the letter 'æ'";
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << endl;
+        cout << "                          1. Ælfred" << endl;
+        cout << "                          2. Æliens" << endl;
+        cout << "                          3. Dæd Aliens" << endl;
+        cout << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        choice = _getch();
+        if (choice == '1') {
+            cout << endl << "CORRECT ANSWER! The letter 'æ' represents the short 'a' sound." << endl;
+        }
+        else {
+            cout << "WRONG ANSWER! Both the second and third answers are correct." << endl;
+        }
+        _getch();
+
+        system("cls");         // QUESTION 4
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q3. Identify the correct Old English sentence using 'æ'";
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "                          1. Þis is a cæt" << endl;
+        cout << "                          2. Þis is a ceet" << endl;
+        cout << "                          3. Þis is a cat" << endl;
+        cout << "                          4. Þis is a caet" << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        choice = _getch();
+        if (choice == '1') {
+            cout << endl << "CORRECT ANSWER! 'cæt' uses Ash for the 'a' sound in 'cat'." << endl;
+        }
+        else {
+            cout << endl << "WRONG ANSWER! 'cæt' is the correct Old English spelling." << endl;
+        }
+        _getch();
+    }
+            
+    //   PROFICIENCY LEVEL 2
+    void prof2lvl1() {            // LEVEL 1 TITLE
+        system("cls");
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "                                              PROFICIENCY 2: WORDS(Old English)                        " << endl << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        _getch();
+        
+        system("cls");            // QUESTION 1
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q1. What does 'Ƿe' mean?";
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "                          1. He" << endl;
+        cout << "                          2. We" << endl;
+        cout << "                          3. They" << endl;
+        cout << "                          4. You" << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        choice = _getch();
+        if (choice == '2') cout << endl << "CORRECT! 'Ƿe' = We" << endl;
+        else cout << endl << "WRONG! 'Ƿe' = We" << endl;
+        _getch();
+
+        system("cls");         // QUESTION 2
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << "Q2. What does 'þu' mean?" << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "                          1. Thou (you)" << endl;
+        cout << "                          2. They" << endl;
+        cout << "                          3. That" << endl;
+        cout << "                          4. This" << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        choice = _getch();
+        if (choice == '1') cout << endl << "Correct!" << endl;
+        else cout << endl << "Wrong! 'þu' = Thou/you" << endl;
+        _getch();
+
+        system("cls");         // QUESTION 3
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q3. What does 'þæt' mean?" << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "                          1. This" << endl;
+        cout << "                          2. That" << endl;
+        cout << "                          3. Thou" << endl;
+        cout << "                          4. We" << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+
+        choice = _getch();
+
+        if (choice == '2') {
+            cout << endl << "CORRECT! 'þæt' = That" << endl;
+        }
+        else {
+            cout << endl << "WRONG! 'þæt' = That" << endl;
+        }
+        _getch();
+    }
+
+    void prof2lvl2() {
+        system("cls");         // QUESTION 1
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q1. What does 'ƿeoruld' mean?" << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "                          1. Sword" << endl;
+        cout << "                          2. World" << endl;
+        cout << "                          3. Warrior" << endl;
+        cout << "                          4. Word" << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        choice = _getch();
+        if (choice == '2') {
+            cout << endl << "CORRECT! 'ƿeoruld' means World." << endl;
+        }
+        else {
+            cout << endl << "WRONG! 'ƿeoruld' means World." << endl;
+        }
+        _getch();
+
+        system("cls");         // QUESTION 2
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q2. What does 'cyning' mean?" << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "                          1. Knight" << endl;
+        cout << "                          2. Prince" << endl;
+        cout << "                          3. King" << endl;
+        cout << "                          4. Castle" << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+
+        choice = _getch();
+
+        if (choice == '3') {
+            cout << endl << "CORRECT! 'cyning' means King." << endl;
+        }
+        else {
+            cout << endl << "WRONG! 'cyning' means King." << endl;
+        }
+        _getch();
+
+        system("cls");         // QUESTION 3
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q4. Type the Old English word for 'King': ";
+        cout << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        string answer;
+        cin >> answer;
+        if (answer == "cyning" || answer == "Cyning" || answer == "CYNING") {
+            cout << endl << "CORRECT ANSWER!" << endl;
+        }
+        else {
+            cout << endl << "WRONG ANSWER! The correct word was 'cyning'." << endl;
+        }
+        _getch();
+
+        system("cls");         // QUESTION 4
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q4. Type the Modern translation for the Old English word 'eorþe': ";
+        cout << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        string answer1;
+        cin >> answer1;
+        if (answer1 == "earth" || answer1 == "Earth" || answer1 == "EARTH" || answer1 == "eorth" || answer1 == "Eorth" || answer1 == "EORTH") {
+            cout << endl << "CORRECT ANSWER! 'eorþe' was the word for 'Earth' in Old English" << endl;
+        }
+        else {
+            cout << endl << "WRONG ANSWER! The correct word was 'Earth'." << endl;
+        }
+        _getch();
+
+        system("cls");         // QUESTION 4
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q3. Which sentence correctly uses previous Old English words?" << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "                          1. Þe cyning rules þe ƿeoruld." << endl;
+        cout << "                          2. Þe king rules þe world." << endl;
+        cout << "                          3. Þe cyning rules þe world." << endl;
+        cout << "                          4. Þe king rules þe ƿeoruld." << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+
+        choice = _getch();
+
+        if (choice == '1') {
+            cout << endl << "CORRECT! This sentence properly uses both 'þ' and 'ƿ' alongside Old English vocabulary." << endl;
+        }
+        else {
+            cout << endl << "WRONG! The first sentence is fully written in proper Old English style." << endl;
+        }
+        _getch();
+    }
+
+    void prof2lvl3() {
+        system("cls");         // QUESTION 1
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q1. What does 'sƿeord' mean?" << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "                          1. Shield" << endl;
+        cout << "                          2. Spear" << endl;
+        cout << "                          3. Sword" << endl;
+        cout << "                          4. Warrior" << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+
+        choice = _getch();
+
+        if (choice == '3') {
+            cout << endl << "CORRECT! 'sƿeord' means Sword." << endl;
+        }
+        else {
+            cout << endl << "WRONG! 'sƿeord' means Sword." << endl;
+        }
+        _getch();
+
+        system("cls");         // QUESTION 2
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q2. What does 'hƿæt' mean?" << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "                          1. Listen!" << endl;
+        cout << "                          2. Sleep" << endl;
+        cout << "                          3. Warrior" << endl;
+        cout << "                          4. Kingdom" << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+
+        choice = _getch();
+
+        if (choice == '1') {
+            cout << endl << "CORRECT! 'Hƿæt!' is often translated as 'Listen!' or 'Lo!'" << endl;
+        }
+        else {
+            cout << endl << "WRONG! 'Hƿæt!' is often translated as 'Listen!' or 'Lo!'" << endl;
+        }
+        _getch();
+
+        system("cls");         // QUESTION 3
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q3. Identify the correct Old English sentence:" << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "                          1. Hƿæt! Þe cyning has a sƿeord." << endl;
+        cout << "                          2. What! The king has a sword." << endl;
+        cout << "                          3. Hƿæt! Þe king has a sword." << endl;
+        cout << "                          4. What! Þe cyning has a sƿeord." << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+
+        choice = _getch();
+
+        if (choice == '1') {
+            cout << endl << "CORRECT! This sentence consistently uses Old English spelling and letters." << endl;
+        }
+        else {
+            cout << endl << "WRONG! The first sentence is the most correct Old English form." << endl;
+        }
+        _getch();
+
+        system("cls");         // QUESTION 4
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q4. Type the modern translation of the following Old English sentence: ";
+        cout << endl << endl << "                          1. Hƿæt! Þe cyning has a sƿeord." << endl << endl << endl << endl << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        string answer;
+        cin >> answer;
+        if (answer == "What! The king has a sword" || answer == "Lo! The king has a sword" || answer == "Listen! The king has a sword" || answer == "what! the king has a sword" || answer == "lo! the king has a sword" || answer == "listen! the king has a sword") {
+            cout << endl << "CORRECT ANSWER!" << endl;
+        }
+        else {
+            cout << endl << "WRONG ANSWER! The correct word was 'cyning'." << endl;
+        }
+        _getch();
+
+    }
+        
+
+
+    //   PROFICIENCY LEVEL 3
+    void prof3lvl1() {
+        system("cls");         // QUESTION 1
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q1. Translate the sentence:" << endl << endl;
+        cout << "                  Þe cyning carries a sƿeord.";
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "                          1. The king carries a sword." << endl;
+        cout << "                          2. The knight carries a shield." << endl;
+        cout << "                          3. The warrior carries a spear." << endl;
+        cout << "                          4. The prince carries a sword." << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+
+        choice = _getch();
+
+        if (choice == '1') {
+            cout << endl << "CORRECT ANSWER!" << endl;
+        }
+        else {
+            cout << endl << "WRONG! 'cyning' means king and 'sƿeord' means sword." << endl;
+        }
+        _getch();
+
+        system("cls");         // QUESTION 2
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q2. Translate the sentence:" << endl << endl;
+        cout << "                  Ƿe ƿillan help þe cyning.";
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "                          1. We will help the king." << endl;
+        cout << "                          2. They will attack the king." << endl;
+        cout << "                          3. We want the sword." << endl;
+        cout << "                          4. Thou will help the king." << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+
+        choice = _getch();
+
+        if (choice == '1') {
+            cout << endl << "CORRECT ANSWER!" << endl;
+        }
+        else {
+            cout << endl << "WRONG! 'Ƿe' means we and 'ƿillan' means will/want." << endl;
+        }
+        _getch();
+
+        system("cls");         // QUESTION 3
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q3. Which sentence is most properly written in Old English style?" << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "                          1. Þe cyning rules þe ƿeoruld." << endl;
+        cout << "                          2. The cyning rules þe world." << endl;
+        cout << "                          3. Þe king rules þe ƿeoruld." << endl;
+        cout << "                          4. The king rules the world." << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+
+        choice = _getch();
+
+        if (choice == '1') {
+            cout << endl << "CORRECT ANSWER!" << endl;
+        }
+        else {
+            cout << endl << "WRONG! The first sentence uses proper Old English spelling throughout." << endl;
+        }
+        _getch();
+    }
+
+
+
+    void prof3lvl2() {
+        system("cls");         // QUESTION 1
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q1. Translate the sentence:" << endl << endl;
+        cout << "                  Hwæt! Wé Gárdena in géardagum.";
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << endl;
+        cout << "                          1. Why! Our Gardens in days of year." << endl;
+        cout << "                          2. Lo! We gardens in the year of days." << endl;
+        cout << "                          3. “Lo! We Spear-Danes in days of old." << endl;
+        cout << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        choice = _getch();
+        if (choice == '1') {
+            cout << endl << "CORRECT ANSWER!";
+        }
+        else {
+            cout << "WRONG ANSWER! The third sentence is correct, because 'þ' represents the 'Th' sound.";
+        }
+        _getch();
+
+        system("cls");         // QUESTION 2
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q2. Translate the sentence:" << endl << endl;
+        cout << "                  Þetta er góður dagur.";
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << endl;
+        cout << "                          1. This is a good day." << endl;
+        cout << "                          2. Data or good dogs." << endl;
+        cout << "                          3. This is a good dog." << endl;
+        cout << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        choice = _getch();
+        if (choice == '1') {
+            cout << endl << "CORRECT ANSWER!";
+        }
+        else {
+            cout << "WRONG ANSWER! The first sentence is correct, because 'þ' represents the 'Th' sound.";
+        }
+        _getch();
+
+    }
+
+    void prof3lvl3() {
+
+        system("cls");         // QUESTION 1
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q1. Translate the sentence:" << endl << endl;
+        cout << "                  Hƿæt! Ƿe are ready for battle.";
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "                          1. Listen! We are ready for battle." << endl;
+        cout << "                          2. We are sleeping peacefully." << endl;
+        cout << "                          3. The king is afraid." << endl;
+        cout << "                          4. The world is ending." << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+
+        choice = _getch();
+
+        if (choice == '1') {
+            cout << endl << "CORRECT ANSWER!" << endl;
+        }
+        else {
+            cout << endl << "WRONG! 'Hƿæt!' means Listen! or Lo!" << endl;
+        }
+        _getch();
+
+        system("cls");         // QUESTION 2
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q2. Identify the properly written Old English sentence:" << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "                          1. Þu hast a sƿeord." << endl;
+        cout << "                          2. You hast a sword." << endl;
+        cout << "                          3. Þu has a sword." << endl;
+        cout << "                          4. Thou hast a sword." << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+
+        choice = _getch();
+
+        if (choice == '1') {
+            cout << endl << "CORRECT ANSWER!" << endl;
+        }
+        else {
+            cout << endl << "WRONG! The first sentence uses proper Old English style." << endl;
+        }
+        _getch();
+
+        system("cls");         // QUESTION 3
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q3. What does 'gód cyning' mean?" << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "                          1. Bad warrior" << endl;
+        cout << "                          2. Great world" << endl;
+        cout << "                          3. Good king" << endl;
+        cout << "                          4. Strong sword" << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+
+        choice = _getch();
+
+        if (choice == '3') {
+            cout << endl << "CORRECT ANSWER!" << endl;
+        }
+        else {
+            cout << endl << "WRONG! 'gód cyning' means good king." << endl;
+        }
+        _getch();
+
+        system("cls");         // QUESTION 4
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q4. Which sentence is fully Old English styled?" << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "                          1. Hƿæt! Þe gód cyning has a sƿeord." << endl;
+        cout << "                          2. Listen! The good king has a sword." << endl;
+        cout << "                          3. Hƿæt! The gód king has a sƿeord." << endl;
+        cout << "                          4. Listen! Þe good cyning has a sword." << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+
+        choice = _getch();
+
+        if (choice == '1') {
+            cout << endl << "CORRECT ANSWER!" << endl;
+        }
+        else {
+            cout << endl << "WRONG! The first sentence is fully consistent in Old English style." << endl;
+        }
+        _getch();
+    }
+
+    void prof3lvl4() {
+       //This part contains the reading and/or writing of a paragraph or story. The paragraph must be common knowledge and simple for modern english speakers for recognizability and simplicity's sake
+    }
+
+    void final() {
+        system("cls");  // FINAL CHALLENGE TITLE SCREEN
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << endl << endl;
+        cout << "                                            FINAL CHALLENGE : LORD'S PRAYER";
+        cout << endl << endl;
+        cout << "                         You will now translate portions of one of the most famous" << endl;
+        cout << "                           prayers in history using your Old English knowledge." << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        _getch();
+
+        // QUESTION 1
+        system("cls");
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q1. Translate the following Old English line:" << endl << endl;
+        cout << "                  Fæder ure, þu þe eart on heofonum," << endl;
+        cout << endl << endl << endl << endl;
+        cout << "                          1. Our Father, thou who art in heaven," << endl;
+        cout << "                          2. Our king, thou who art in battle," << endl;
+        cout << "                          3. Father of warriors upon earth," << endl;
+        cout << "                          4. Great king of the heavens," << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+
+        choice = _getch();
+
+        if (choice == '1') {
+            cout << endl << "CORRECT ANSWER! 'Fæder ure' means 'Our Father' and 'heofonum' refers to heaven." << endl;
+        }
+        else {
+            cout << endl << "WRONG! The first translation is correct." << endl;
+        }
+        _getch();
+
+
+        // QUESTION 2
+        system("cls");
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q2. What does the word 'heofonum' most closely mean?" << endl;
+        cout << endl << endl << endl << endl << endl << endl;
+        cout << "                          1. Kingdom" << endl;
+        cout << "                          2. Heaven" << endl;
+        cout << "                          3. Warrior" << endl;
+        cout << "                          4. Sword" << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+
+        choice = _getch();
+
+        if (choice == '2') {
+            cout << endl << "CORRECT ANSWER! 'Heofonum' refers to Heaven." << endl;
+        }
+        else {
+            cout << endl << "WRONG! 'Heofonum' means Heaven." << endl;
+        }
+        _getch();
+
+
+        // QUESTION 3
+        system("cls");
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q3. Translate the following line:" << endl << endl;
+        cout << "                  Si þin nama gehalgod." << endl;
+        cout << endl << endl << endl << endl;
+        cout << "                          1. Thy kingdom come." << endl;
+        cout << "                          2. Blessed be the warriors." << endl;
+        cout << "                          3. Hallowed be thy name." << endl;
+        cout << "                          4. Glory to the king." << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+
+        choice = _getch();
+
+        if (choice == '3') {
+            cout << endl << "CORRECT ANSWER! 'Nama' means name, and 'gehalgod' means hallowed or sanctified." << endl;
+        }
+        else {
+            cout << endl << "WRONG! The third translation is correct." << endl;
+        }
+        _getch();
+
+
+        // QUESTION 4
+        system("cls");
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << "Q4. Which sentence is written most correctly in Old English style?" << endl;
+        cout << endl << endl << endl << endl;
+        cout << "                          1. Fæder ure, þu þe eart on heofonum." << endl;
+        cout << "                          2. Father ure, thou þe art in heaven." << endl;
+        cout << "                          3. Fæder our, þu who art on heofonum." << endl;
+        cout << "                          4. Our father, þu þe eart in heaven." << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+
+        choice = _getch();
+
+        if (choice == '1') {
+            cout << endl << "CORRECT ANSWER! The first sentence is the most consistently written in Old English style." << endl;
+        }
+        else {
+            cout << endl << "WRONG! The first sentence is the correct answer." << endl;
+        }
+        _getch();
+
+
+        // FINAL PARAGRAPH
+        system("cls");
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl;
+        cout << "                                      THE LORD'S PRAYER IN OLD ENGLISH";
+        cout << endl << endl << endl;
+
+        cout << "Fæder ure, þu þe eart on heofonum," << endl;
+        cout << "Si þin nama gehalgod." << endl;
+        cout << "Tobecume þin rice." << endl;
+        cout << "Gewurþe ðin willa on eorðan swa swa on heofonum." << endl;
+        cout << "Urne gedæghwamlican hlaf syle us todæg." << endl;
+        cout << "And forgyf us ure gyltas," << endl;
+        cout << "swa swa we forgyfað urum gyltendum." << endl;
+
+        cout << endl << endl;
+        cout << "                            Congratulations! You have completed Old English.";
+        cout << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+
+        _getch();
+
+    }
+};
+
+
+
+class Hindi {
+public:
+    char choice;
+public:
+    //   PROFICIENCY LEVEL 1
+    void prof1lvl1() {
+            system("cls");
+            cout << "------------------------------------------------------------------------------------------------------------------------";
+            cout << endl << endl << "HINDI - PROFICIENCY 1: Alphabets (स्वर और व्यंजन)" << endl << endl;
+            cout << "Q1. Which letter represents 'ka'?" << endl;
+            cout << "1. क    2. ख    3. ग    4. घ" << endl;
+            choice = _getch();
+            if (choice == '1') cout << endl << "Correct! क = ka" << endl;
+            else cout << endl << "Wrong! क = ka" << endl;
+            _getch();
+
+            system("cls");
+            cout << "Q2. Which letter represents 'ta'?" << endl;
+            cout << "1. त    2. ट    3. थ    4. द" << endl;
+            choice = _getch();
+            if (choice == '1') cout << endl << "Correct! त = ta" << endl;
+            else cout << endl << "Wrong! त = ta" << endl;
+            _getch();
+        }
+
+    void prof1lvl2() {
+        // QUESTION 1
+
+        // QUESTION 2
+
+        // QUESTION 3
+    }
+
+    void prof1lvl3() {
+        // QUESTION 1
+
+       // QUESTION 2
+
+       // QUESTION 3
+    }
+
+    //   PROFICIENCY LEVEL 2
+    void prof2lvl1() {
+        system("cls");
+        cout << "Translate the following by selecting proper option:" << endl << endl;
+        cout << "1. गैलिफ़्रे \n\n";
+        cout << "Gallam    Freya    Gallifrey" << endl << endl;
+        choice = _getch();
+        if (choice == '3') {
+            cout << endl << "CORRECT ANSWER!";
+        }
+        else {
+            cout << "WRONG ANSWER!";
+        }
+    }
+
+    void prof2lvl2() {
+        // QUESTION 1
+
+        // QUESTION 2
+
+        // QUESTION 3
+    }
+
+    void prof2lvl3() {
+        // QUESTION 1
+
+       // QUESTION 2
+
+       // QUESTION 3
+    }
+
+
+
+    //   PROFICIENCY LEVEL 3
+
+    void prof3lvl1() {
+        // QUESTION 1
+
+       // QUESTION 2
+
+       // QUESTION 3
+    }
+
+    void prof3lvl2() {
+        // QUESTION 1
+
+       // QUESTION 2
+
+       // QUESTION 3
+    }
+
+    void prof3lvl3() {
+        // QUESTION 1
+
+        // QUESTION 2
+
+        // QUESTION 3
+    }
+
+    void final() {
+        // This part contains the reading and/or writing of a paragraph or story. The paragraph must be common knowledge and simple even for Pakistani's for recognizability and simplicity's sake
+    }
+};
+
+
+class Spanish {
+    void prof1lvl1() {
+        // QUESTION 1
+
+        // QUESTION 2
+
+        // QUESTION 3
+    }
+
+    void prof1lvl2() {
+        // QUESTION 1
+
+        // QUESTION 2
+
+        // QUESTION 3
+    }
+
+    void prof1lvl3() {
+        // QUESTION 1
+
+       // QUESTION 2
+
+       // QUESTION 3
+    }
+
+    void prof2lvl1() {
+        // QUESTION 1
+
+        // QUESTION 2
+
+        // QUESTION 3
+    }
+
+    void prof2lvl2() {
+        // QUESTION 1
+
+        // QUESTION 2
+
+        // QUESTION 3
+    }
+
+    void prof2lvl3() {
+        // QUESTION 1
+
+       // QUESTION 2
+
+       // QUESTION 3
+    }
+
+
+
+    //   PROFICIENCY LEVEL 3
+
+    void prof3lvl1() {
+        // QUESTION 1
+
+       // QUESTION 2
+
+       // QUESTION 3
+    }
+
+    void prof3lvl2() {
+        // QUESTION 1
+
+       // QUESTION 2
+
+       // QUESTION 3
+    }
+
+    void prof3lvl3() {
+        // QUESTION 1
+
+        // QUESTION 2
+
+        // QUESTION 3
+    }
+
+    void final() {
+        // This part contains the reading and/or writing of a paragraph or story. The paragraph must be common knowledge and simple even for foreigners for recognizability and simplicity's sake
+    }
+};
+
+
+class Language {
+public:
+    char l1;
+    char prof;
+public:
+    void select() {
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "                                         Which language would you like to select?" << endl;
+        cout << endl << endl;
+        cout << "                                                     1. Old English" << endl;
+        cout << "                                                     2. Spanish" << endl;
+        cout << "                                                     3. Hindi          " << endl << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        speak(L"Which language would you like to learn today?");
+        this->l1 = _getch();
+        system("cls");
+        
+
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "                                            Describe your Proficiency in this Language" << endl;
+        cout << endl << endl;
+        cout << "                                                     1. Basic (Alphabets)" << endl;
+        cout << "                                                     2. Average (Words)" << endl;
+        cout << "                                                     3. Intermediate (Sentences)" << endl << endl;
+        cout << endl << endl << endl << endl << endl << endl << endl << endl;
+        cout << "------------------------------------------------------------------------------------------------------------------------";
+        speak(L"Nice choice, Describe your proficiency in this language.");
+        this->prof = _getch();
+        if (l1 == '1') {
+            Old o1;
+            if (prof == '1') {
+                o1.prof1lvl1();
+                o1.prof1lvl2();
+                o1.prof1lvl3();
+                system("cls");
+                cout << "------------------------------------------------------------------------------------------------------------------------";
+                cout << endl << endl << endl << endl << endl << endl << endl << endl;
+                cout << "                                 CONGRATS! You have passed 'Proficiency Level 1' in Old English." << endl;
+                cout << "                                           Would you like to move on to the next Level?" << endl;
+                cout << endl << endl << endl << endl;
+                cout << "                                                 Yes (Y/y)                 No (N/n)";
+                cout << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl;
+                cout << "------------------------------------------------------------------------------------------------------------------------";
+                speak(L"CONGRATS! You have passed 'Proficiency Level 1' in Old English.");
+                speak(L"Would you like to move on to the next Level?");
+                char yn;
+                yn =_getch();
+                if (yn == 'y' || yn == 'Y' || yn == '1') {
+                    prof = '2';
+                }
+                if (yn != 'y' && yn != 'Y' && yn != 'n' && yn != 'N') {
+                    system("cls");
+                    cout << "------------------------------------------------------------------------------------------------------------------------";
+                    cout << endl << endl << endl << endl << endl << endl << endl << endl;
+                    cout << "                                 CONGRATS! You have passed 'Proficiency Level 1' in Old English." << endl;
+                    cout << "                                           Would you like to move on to the next Level?" << endl;
+                    cout << endl << endl << endl << endl;
+                    cout << "                                                         ERROR! INVALID INPUT!";
+                    cout << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl;
+                    cout << "------------------------------------------------------------------------------------------------------------------------";
+                    speak(L"ERROR! INVALID INPUT");
+                }                
+            }
+            if (prof == '2') {
+                o1.prof2lvl1();
+                o1.prof2lvl2();
+                o1.prof2lvl3();
+                system("cls");
+                cout << "------------------------------------------------------------------------------------------------------------------------";
+                cout << endl << endl << endl << endl << endl << endl << endl << endl;
+                cout << "                                 CONGRATS! You have passed 'Proficiency Level 2' in Old English." << endl;
+                cout << "                                           Would you like to move on to the next Level?" << endl;
+                cout << endl << endl << endl << endl;
+                cout << "                                                 Yes (Y/y)                 No (N/n)";
+                cout << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl;
+                cout << "------------------------------------------------------------------------------------------------------------------------";
+                speak(L"CONGRATS! You have passed 'Proficiency Level 2' in Old English.");
+                speak(L"Would you like to move on to the next Level?");
+                char yn;
+                yn = _getch();
+                if (yn == 'y' || yn == 'Y' || yn == '1') {
+                    prof = '3';
+                }
+                if (yn != 'y' && yn != 'Y' && yn != 'n' && yn != 'N') {
+                    system("cls");
+                    cout << "------------------------------------------------------------------------------------------------------------------------";
+                    cout << endl << endl << endl << endl << endl << endl << endl << endl;
+                    cout << "                                 CONGRATS! You have passed 'Proficiency Level 2' in Old English." << endl;
+                    cout << "                                           Would you like to move on to the next Level?" << endl;
+                    cout << endl << endl << endl << endl;
+                    cout << "                                                         ERROR! INVALID INPUT!";
+                    cout << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl;
+                    cout << "------------------------------------------------------------------------------------------------------------------------";
+                    speak(L"ERROR! INVALID INPUT");
+                }
+            }
+            if (prof == '3') {
+                o1.prof3lvl1();
+                o1.prof3lvl2();
+                o1.prof3lvl3();
+                o1.prof3lvl4();
+                system("cls");
+                cout << "------------------------------------------------------------------------------------------------------------------------";
+                cout << endl << endl << endl << endl << endl << endl << endl << endl;
+                cout << "                                 CONGRATS! You have passed 'Proficiency Level 3' in Old English." << endl;
+                cout << "                                           Would you like to move on to the next Level?" << endl;
+                cout << endl << endl << endl << endl;
+                cout << "                                                 Yes (Y/y)                 No (N/n)";
+                cout << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl;
+                cout << "------------------------------------------------------------------------------------------------------------------------";
+                speak(L"CONGRATS! You have passed 'Proficiency Level 3' in Old English.");
+                speak(L"Would you like to move on to the next Level?");
+                char yn;
+                yn = _getch();
+                if (yn == 'y' || yn == 'Y' || yn == '1') {
+                    prof = '3';
+                }
+                if (yn != 'y' && yn != 'Y' && yn != 'n' && yn != 'N') {
+                    system("cls");
+                    cout << "------------------------------------------------------------------------------------------------------------------------";
+                    cout << endl << endl << endl << endl << endl << endl << endl << endl;
+                    cout << "                                 CONGRATS! You have passed 'Proficiency Level 3' in Old English." << endl;
+                    cout << "                                           Would you like to move on to the next Level?" << endl;
+                    cout << endl << endl << endl << endl;
+                    cout << "                                                         ERROR! INVALID INPUT!";
+                    cout << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl;
+                    cout << "------------------------------------------------------------------------------------------------------------------------";
+                    speak(L"ERROR! INVALID INPUT");
+                }
+                o1.final();
+                system("cls");
+                Language l;
+                l.select();
+            }
+        }
+        if (l1 == '3') 
+        {
+            Hindi h1;
+            if (prof == '1') {
+
+            }
+            if (prof == '2') {
+                h1.prof2lvl1();
+            }
+        }
+    }
+};
+
+
+int main() {
+    SetConsoleOutputCP(CP_UTF8);   // enable UTF-8 output
+    SetConsoleCP(CP_UTF8);         // input too (optional)
+    cout << "------------------------------------------------------------------------------------------------------------------------";
+    cout << endl << endl << endl << endl << endl << endl << endl << endl;
+    cout << "                               A LANGUAGE LEARNING APPLICATION DESIGNED BY IRTIZA, FAIZAN, ARSHAD AND GOHAR:" << endl;
+    cout << "                                                                LINGUISTICO!" << endl;
+    cout <<endl<<  endl << endl << endl << endl;
+    cout << "                                                         PRESS ANY KEY TO CONTINUE";
+    cout << endl << endl << endl << endl << endl << endl << endl << endl << endl << endl;
+    cout << "------------------------------------------------------------------------------------------------------------------------";
+    speak(L"Hello! Welcome to LINGUISTICO! A Language learning app! We thank you for taking the time to use it and hope you learn something new.");
+    speak(L"Press any key to continue.");
+    _getch();
+    Language l1;
+    l1.select();
+}
